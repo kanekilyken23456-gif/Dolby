@@ -1,0 +1,6 @@
+id=oplus_dolby_bridge
+name=Oplus Dolby Bridge
+version=v0.9
+versionCode=9
+author=Umi
+description=Service pengganti com.oplus.dolbyeffect.controlservice.START agar Settings Dolby bisa terhubung dan profil Dolby (Cerdas, Musik, Teater, Game) berfungsi.

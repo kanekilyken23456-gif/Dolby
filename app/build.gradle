@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.oplus.dolbybridge'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.oplus.dolbybridge'
+        minSdk 29
+        targetSdk 34
+        versionCode 9
+        versionName '0.9'
+    }
+
+    buildFeatures {
+        aidl true
+    }
+
+    signingConfigs {
+        release {
+            storeFile rootProject.file('release.jks')
+            storePassword 'android'
+            keyAlias 'bridge'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
